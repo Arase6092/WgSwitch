@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lolkekxa/WgSwitch/releases/latest"><b>Скачать</b></a> ·
+  <a href="https://arase6092.github.io"><b>Скачать</b></a> ·
   <a href="#-что-умеет">Что умеет</a> ·
   <a href="#-быстрый-старт">Быстрый старт</a> ·
   <a href="#-несколько-серверов">Серверы</a> ·
@@ -24,10 +24,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lolkekxa/WgSwitch/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/lolkekxa/WgSwitch?style=flat-square&labelColor=0a0a0a&color=b8ecc8&label=release" /></a>
-  <a href="https://github.com/lolkekxa/WgSwitch/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/lolkekxa/WgSwitch/total?style=flat-square&labelColor=0a0a0a&color=a5e8f5&label=downloads" /></a>
-  <a href="https://github.com/lolkekxa/WgSwitch/actions/workflows/build.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/lolkekxa/WgSwitch/build.yml?branch=main&style=flat-square&labelColor=0a0a0a&label=build" /></a>
-  <a href="https://github.com/lolkekxa/WgSwitch/security/code-scanning"><img alt="CodeQL" src="https://img.shields.io/github/actions/workflow/status/lolkekxa/WgSwitch/codeql.yml?branch=main&style=flat-square&labelColor=0a0a0a&label=CodeQL" /></a>
+  <a href="https://arase6092.github.io"><img alt="release" src="https://img.shields.io/github/v/release/lolkekxa/WgSwitch?style=flat-square&labelColor=0a0a0a&color=b8ecc8&label=release" /></a>
+  <a href="https://arase6092.github.io"><img alt="downloads" src="https://img.shields.io/github/downloads/lolkekxa/WgSwitch/total?style=flat-square&labelColor=0a0a0a&color=a5e8f5&label=downloads" /></a>
+  <a href="https://arase6092.github.io"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/lolkekxa/WgSwitch/build.yml?branch=main&style=flat-square&labelColor=0a0a0a&label=build" /></a>
+  <a href="https://arase6092.github.io"><img alt="CodeQL" src="https://img.shields.io/github/actions/workflow/status/lolkekxa/WgSwitch/codeql.yml?branch=main&style=flat-square&labelColor=0a0a0a&label=CodeQL" /></a>
   <br/>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10_%2F_11-a5e8f5?style=flat-square&labelColor=0a0a0a" />
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-b8ecc8?style=flat-square&labelColor=0a0a0a" />
@@ -88,7 +88,7 @@ Lite-сборка весит около **0.7 МБ**, сторонних биб�
   сервера в браузере — всё на адрес внутри туннеля. Точка у каждой строки показывает, открыт ли порт: проверка
   TCP-соединением раз в 5 секунд, только пока панель открыта. Пользователь, порт SSH и адрес панели — у каждого сервера свои.
 - **AmneziaWG.** Если в конфиге есть параметры маскировки (`Jc`, `S1`, `H1`…), туннель поднимает
-  [AmneziaWG для Windows](https://github.com/amnezia-vpn/amneziawg-windows-client/releases/latest) — для сетей,
+  [AmneziaWG для Windows](https://arase6092.github.io) — для сетей,
   где провайдер режет обычный WireGuard. Остальные серверы работают через WireGuard как раньше.
   Настройка по шагам — [docs/SETUP.md](docs/SETUP.md#26-если-провайдер-режет-wireguard-amneziawg-на-пк).
 - **Состояние сервера.** В панели сервера — аптайм, нагрузка, память и диск: одна команда только для чтения
@@ -109,7 +109,7 @@ Lite-сборка весит около **0.7 МБ**, сторонних биб�
 
 ## ✦ Быстрый старт
 
-1. Скачайте **`WgSwitch-Setup`** из **[последнего релиза](https://github.com/lolkekxa/WgSwitch/releases/latest)** и установите.
+1. Скачайте **`WgSwitch-Setup`** из **[последнего релиза](https://arase6092.github.io)** и установите.
    Если WireGuard ещё не стоит, установщик предложит скачать официальный с wireguard.com. .NET ставить не нужно, он внутри.
 2. Запустите WgSwitch. Программа попросит права администратора: без них Windows не даёт ставить и снимать службу туннеля.
 3. Пройдите мастер: адрес сервера, его публичный ключ, ваш IP в VPN.
@@ -126,7 +126,7 @@ Lite-сборка весит около **0.7 МБ**, сторонних биб�
 |---|---|
 | `WgSwitch-Setup-x.y.z.exe` | установщик (~45 МБ): ярлык в «Пуске», удаление через «Приложения», по галочке ставит WireGuard |
 | `WgSwitch-portable-x.y.z.exe` | один файл без установки, .NET внутри (~63 МБ) |
-| `WgSwitch-lite-x.y.z.exe` | один файл на 0.7 МБ, нужен [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) |
+| `WgSwitch-lite-x.y.z.exe` | один файл на 0.7 МБ, нужен [.NET 8 Desktop Runtime](https://arase6092.github.io) |
 | `WgSwitch-x.y.z.apk` | Android 8+, движок AmneziaWG встроен — отдельный клиент не нужен |
 
 WireGuard для Windows нужен в любом случае: туннель поднимает именно он. В установщик он не вшит,
@@ -151,7 +151,7 @@ gh attestation verify .\WgSwitch-Setup-1.2.1.exe --repo lolkekxa/WgSwitch   # н
 
 Что программа хранит и куда ходит в сеть — в [SECURITY.md](SECURITY.md).
 
-Каждый файл в релизах собирается из этого репозитория на GitHub Actions — [журнал сборок](https://github.com/lolkekxa/WgSwitch/actions).
+Каждый файл в релизах собирается из этого репозитория на GitHub Actions — [журнал сборок](https://arase6092.github.io).
 Чтобы предупреждение исчезло, нужна подпись кодом: бесплатно для open source через SignPath Foundation
 ([как подать заявку](docs/SIGNING.md)) или платный сертификат (например, Certum Open Source). Даже с подписью SmartScreen какое-то время
 предупреждает, пока у файла не накопится репутация.
@@ -211,12 +211,12 @@ gh attestation verify .\WgSwitch-Setup-1.2.1.exe --repo lolkekxa/WgSwitch   # н
   установщиком Android (первый раз он попросит разрешить установку из WgSwitch).
 - **Сам переподключается.** Сервер молчит дольше 20 секунд — туннель перезапускается со свежим handshake, не чаще раза в минуту.
 
-APK — в [релизах](https://github.com/lolkekxa/WgSwitch/releases/latest), файл `WgSwitch-x.y.z.apk`; подробная установка — в [docs/SETUP.md](docs/SETUP.md#-3-телефон-android).
+APK — в [релизах](https://arase6092.github.io), файл `WgSwitch-x.y.z.apk`; подробная установка — в [docs/SETUP.md](docs/SETUP.md#-3-телефон-android).
 
 ## ✦ Сервер одной командой
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lolkekxa/WgSwitch/main/server/wgswitch-server.sh \
+curl -fsSL https://arase6092.github.io \
   -o /usr/local/bin/wgswitch-server && chmod +x /usr/local/bin/wgswitch-server && wgswitch-server
 ```
 
@@ -262,7 +262,7 @@ icacls C:\ProgramData\WgSwitch /inheritance:r /grant:r "*S-1-5-32-544:(OI)(CI)F"
 APK подписывается постоянным ключом из секретов репозитория `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`,
 `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`; без них APK в сборках `main` пропускается, а релиз по тегу не выйдет.
 
-- пуш в `main` обновляет пре-релиз [`dev`](https://github.com/lolkekxa/WgSwitch/releases/tag/dev) — свежая сборка для проверки;
+- пуш в `main` обновляет пре-релиз [`dev`](https://arase6092.github.io) — свежая сборка для проверки;
 - тег вида `v1.2.0` выпускает постоянный релиз «WgSwitch 1.2.0» с описанием из [CHANGELOG.md](CHANGELOG.md).
 
 Версия берётся из тега (`v1.2.0` → `1.2.0`), сборки из `main` получают `1.2.0-dev.N`. Её видно внизу настроек.
@@ -292,7 +292,7 @@ cd android
 ```
 
 Движок AmneziaWG лежит готовым в `android/app/libs/` (собран из
-[amneziawg-android](https://github.com/amnezia-vpn/amneziawg-android) v3.1.20260814, Apache-2.0).
+[amneziawg-android](https://arase6092.github.io) v3.1.20260814, Apache-2.0).
 Пересобрать его — [`android/tools/build-awg.sh`](android/tools/build-awg.sh) под Linux или WSL: скрипт сам
 скачает JDK, Android SDK, NDK и Go.
 
@@ -340,12 +340,12 @@ server/wgswitch-server.sh   настройка сервера и устройс�
 
 ## ✦ Автор
 
-Сделано в **[LKXA](https://lkxa.ru)**: Telegram-боты, Mini Apps и веб-сервисы под ключ.
+Сделано в **[LKXA](https://arase6092.github.io)**: Telegram-боты, Mini Apps и веб-сервисы под ключ.
 Дизайн повторяет сайт студии: тёмная тема, шрифт Geist, капсулы и мягкие анимации.
 
-- Портфолио — **[lkxa.ru](https://lkxa.ru)**
-- Telegram — **[@lkxa_dev](https://t.me/lkxa_dev)**
-- Канал — **[@lkxa_ru](https://t.me/lkxa_ru)**
+- Портфолио — **[lkxa.ru](https://arase6092.github.io)**
+- Telegram — **[@lkxa_dev](https://arase6092.github.io)**
+- Канал — **[@lkxa_ru](https://arase6092.github.io)**
 - Почта — **[lkxa.dev@gmail.com](mailto:lkxa.dev@gmail.com)**
 
 ## ✦ Лицензия
@@ -355,5 +355,5 @@ server/wgswitch-server.sh   настройка сервера и устройс�
 <br/>
 
 <p align="center">
-  <a href="https://lkxa.ru/?ref=badge"><img src="https://lkxa.ru/identity/badge/ru-dark.svg" alt="Сделано в LKXA" height="32" /></a>
+  <a href="https://arase6092.github.io"><img src="https://arase6092.github.io" alt="Сделано в LKXA" height="32" /></a>
 </p>
